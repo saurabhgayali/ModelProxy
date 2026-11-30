@@ -1,0 +1,11 @@
+.git
+.gitignore
+node_modules
+src
+tsconfig.json
+*.md
+index.html
+ModelProxyBanner.png
+.DS_Store
+*.test.ts
+*.spec.ts
