@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build output
+dist/
+build/
+*.js
+*.d.ts
+*.d.ts.map
+*.js.map
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI Folder (development only)
+.ai/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Env
+.env
+.env.local
+.env.*.local
