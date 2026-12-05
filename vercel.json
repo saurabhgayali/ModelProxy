@@ -1,0 +1,5 @@
+{
+  "buildCommand": "",
+  "installCommand": "echo 'Skipping install'",
+  "outputDirectory": "."
+}
